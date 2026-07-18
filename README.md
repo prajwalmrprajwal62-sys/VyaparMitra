@@ -1,4 +1,4 @@
-# 🏪 VyaparMitra AI
+# 🏪 VyaparMitra AI (TEAM COGNIVEX)
 
 **VyaparMitra** is an AI-powered business advisor tailored for Indian Micro, Small, and Medium Enterprises (MSMEs). By combining the reasoning power of Google's **Gemma** with a curated dataset of 50 real government schemes, VyaparMitra acts as an intelligent consultant that diagnoses business bottlenecks and recommends the perfect government support scheme.
 
