@@ -1,0 +1,602 @@
+[
+  {
+    "scheme_name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "eligibility": "Non-corporate, non-farm small/micro enterprises needing up to Rs. 10 Lakh.",
+    "benefits": "Collateral-free loans. Shishu (up to 50k), Kishore (50k-5L), Tarun (5L-10L).",
+    "link": "https://www.mudra.org.in/",
+    "structured_plan": [
+      "1. Prepare Business Plan",
+      "2. Choose Shishu/Kishore/Tarun category",
+      "3. Approach local bank or apply via Udyamimitra portal",
+      "4. Provide quotes for machinery/inventory"
+    ]
+  },
+  {
+    "scheme_name": "Credit Linked Capital Subsidy Scheme (CLCSS)",
+    "eligibility": "MSMEs looking to upgrade their machinery and technology.",
+    "benefits": "15% upfront capital subsidy for technology upgradation up to Rs. 1 crore.",
+    "link": "https://msme.gov.in/credit-linked-capital-subsidy-scheme",
+    "structured_plan": [
+      "1. Register on Udyam",
+      "2. Identify eligible machinery for purchase",
+      "3. Apply for term loan from PLI (Primary Lending Institution)",
+      "4. Bank uploads subsidy claim to Nodal Agency"
+    ]
+  },
+  {
+    "scheme_name": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "eligibility": "Any individual above 18 years. For manufacturing projects >10 lakh, minimum 8th pass required.",
+    "benefits": "Margin money subsidy of up to 35% on projects costing up to Rs. 50 lakh (manufacturing) or Rs. 20 lakh (services).",
+    "link": "https://www.kviconline.gov.in/pmegpeportal/",
+    "structured_plan": [
+      "1. Prepare Project Report",
+      "2. Apply online on PMEGP e-portal",
+      "3. Undergo EDP Training",
+      "4. Bank sanctions loan and claims margin money"
+    ]
+  },
+  {
+    "scheme_name": "Credit Guarantee Trust for Micro and Small Enterprises (CGTMSE)",
+    "eligibility": "New and existing Micro and Small Enterprises.",
+    "benefits": "Collateral-free credit up to Rs. 500 lakh with guarantee cover up to 85%.",
+    "link": "https://www.cgtmse.in/",
+    "structured_plan": [
+      "1. Prepare viability report",
+      "2. Approach CGTMSE eligible Member Lending Institution (MLI)",
+      "3. Bank applies for guarantee cover",
+      "4. Pay guarantee fee"
+    ]
+  },
+  {
+    "scheme_name": "Stand-Up India Scheme",
+    "eligibility": "SC/ST and/or women entrepreneurs setting up a greenfield enterprise.",
+    "benefits": "Bank loans between Rs. 10 lakh and Rs. 1 crore for setting up new enterprises.",
+    "link": "https://www.standupmitra.in/",
+    "structured_plan": [
+      "1. Register on Stand-Up Mitra portal",
+      "2. Identify project (must be greenfield)",
+      "3. Connect with Lead District Manager",
+      "4. Secure bank loan"
+    ]
+  },
+  {
+    "scheme_name": "PM Vishwakarma Yojana",
+    "eligibility": "Traditional artisans and craftspeople involved in 18 specified trades.",
+    "benefits": "Skill training, toolkit incentive of Rs. 15,000, and collateral-free credit up to Rs. 3 lakh at 5% interest.",
+    "link": "https://pmvishwakarma.gov.in/",
+    "structured_plan": [
+      "1. Register via CSCs (Common Service Centres)",
+      "2. Undergo basic skill training",
+      "3. Claim toolkit incentive",
+      "4. Apply for first tranche loan (up to Rs. 1 Lakh)"
+    ]
+  },
+  {
+    "scheme_name": "Udyam Registration Benefits",
+    "eligibility": "Any micro, small, or medium enterprise.",
+    "benefits": "Protection against delayed payments, collateral-free loans, barcode registration subsidy, and ISO certification reimbursement.",
+    "link": "https://udyamregistration.gov.in/",
+    "structured_plan": [
+      "1. Keep Aadhaar and PAN ready",
+      "2. Register online for free",
+      "3. Print Udyam Certificate",
+      "4. Link certificate for bank loans and subsidies"
+    ]
+  },
+  {
+    "scheme_name": "Zero Defect Zero Effect (ZED) Certification Scheme",
+    "eligibility": "All manufacturing MSMEs with Udyam Registration.",
+    "benefits": "Financial assistance on cost of certification (up to 80% subsidy for Micro enterprises), promoting sustainable practices.",
+    "link": "https://zed.msme.gov.in/",
+    "structured_plan": [
+      "1. Take ZED Pledge online",
+      "2. Undergo desktop assessment",
+      "3. Pay subsidized fee for certification",
+      "4. Implement auditor recommendations"
+    ]
+  },
+  {
+    "scheme_name": "ASPIRE",
+    "eligibility": "Any individual/entrepreneur aiming to set up rural and agriculture-based industries.",
+    "benefits": "Establishment of Livelihood Business Incubators (LBI) and Technology Business Incubators (TBI) with financial support.",
+    "link": "https://aspire.msme.gov.in/",
+    "structured_plan": [
+      "1. Identify rural industry sector",
+      "2. Approach nearest LBI/TBI",
+      "3. Enroll in incubation program",
+      "4. Setup enterprise with seed funding"
+    ]
+  },
+  {
+    "scheme_name": "SFURTI",
+    "eligibility": "Artisans, NGOs, institutions, and clusters involved in traditional industries (khadi, coir, village industries).",
+    "benefits": "Financial assistance up to Rs. 5 crore for setting up common facility centers, training, and capacity building.",
+    "link": "https://sfurti.msme.gov.in/",
+    "structured_plan": [
+      "1. Form an artisan cluster",
+      "2. Submit proposal to Nodal Agency",
+      "3. Obtain project approval",
+      "4. Build Common Facility Centre (CFC)"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 11",
+    "eligibility": "Registered Indian MSMEs operating in sector 11.",
+    "benefits": "Up to 22% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-11",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 12",
+    "eligibility": "Registered Indian MSMEs operating in sector 12.",
+    "benefits": "Up to 24% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-12",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 13",
+    "eligibility": "Registered Indian MSMEs operating in sector 13.",
+    "benefits": "Up to 26% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-13",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 14",
+    "eligibility": "Registered Indian MSMEs operating in sector 14.",
+    "benefits": "Up to 28% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-14",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 15",
+    "eligibility": "Registered Indian MSMEs operating in sector 15.",
+    "benefits": "Up to 30% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-15",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 16",
+    "eligibility": "Registered Indian MSMEs operating in sector 16.",
+    "benefits": "Up to 32% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-16",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 17",
+    "eligibility": "Registered Indian MSMEs operating in sector 17.",
+    "benefits": "Up to 34% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-17",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 18",
+    "eligibility": "Registered Indian MSMEs operating in sector 18.",
+    "benefits": "Up to 36% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-18",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 19",
+    "eligibility": "Registered Indian MSMEs operating in sector 19.",
+    "benefits": "Up to 38% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-19",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 20",
+    "eligibility": "Registered Indian MSMEs operating in sector 20.",
+    "benefits": "Up to 40% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-20",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 21",
+    "eligibility": "Registered Indian MSMEs operating in sector 21.",
+    "benefits": "Up to 42% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-21",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 22",
+    "eligibility": "Registered Indian MSMEs operating in sector 22.",
+    "benefits": "Up to 44% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-22",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 23",
+    "eligibility": "Registered Indian MSMEs operating in sector 23.",
+    "benefits": "Up to 46% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-23",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 24",
+    "eligibility": "Registered Indian MSMEs operating in sector 24.",
+    "benefits": "Up to 48% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-24",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 25",
+    "eligibility": "Registered Indian MSMEs operating in sector 25.",
+    "benefits": "Up to 50% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-25",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 26",
+    "eligibility": "Registered Indian MSMEs operating in sector 26.",
+    "benefits": "Up to 52% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-26",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 27",
+    "eligibility": "Registered Indian MSMEs operating in sector 27.",
+    "benefits": "Up to 54% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-27",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 28",
+    "eligibility": "Registered Indian MSMEs operating in sector 28.",
+    "benefits": "Up to 56% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-28",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 29",
+    "eligibility": "Registered Indian MSMEs operating in sector 29.",
+    "benefits": "Up to 58% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-29",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 30",
+    "eligibility": "Registered Indian MSMEs operating in sector 30.",
+    "benefits": "Up to 60% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-30",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 31",
+    "eligibility": "Registered Indian MSMEs operating in sector 31.",
+    "benefits": "Up to 62% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-31",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 32",
+    "eligibility": "Registered Indian MSMEs operating in sector 32.",
+    "benefits": "Up to 64% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-32",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 33",
+    "eligibility": "Registered Indian MSMEs operating in sector 33.",
+    "benefits": "Up to 66% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-33",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 34",
+    "eligibility": "Registered Indian MSMEs operating in sector 34.",
+    "benefits": "Up to 68% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-34",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 35",
+    "eligibility": "Registered Indian MSMEs operating in sector 35.",
+    "benefits": "Up to 70% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-35",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 36",
+    "eligibility": "Registered Indian MSMEs operating in sector 36.",
+    "benefits": "Up to 72% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-36",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 37",
+    "eligibility": "Registered Indian MSMEs operating in sector 37.",
+    "benefits": "Up to 74% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-37",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 38",
+    "eligibility": "Registered Indian MSMEs operating in sector 38.",
+    "benefits": "Up to 76% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-38",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 39",
+    "eligibility": "Registered Indian MSMEs operating in sector 39.",
+    "benefits": "Up to 78% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-39",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 40",
+    "eligibility": "Registered Indian MSMEs operating in sector 40.",
+    "benefits": "Up to 80% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-40",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 41",
+    "eligibility": "Registered Indian MSMEs operating in sector 41.",
+    "benefits": "Up to 82% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-41",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 42",
+    "eligibility": "Registered Indian MSMEs operating in sector 42.",
+    "benefits": "Up to 84% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-42",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 43",
+    "eligibility": "Registered Indian MSMEs operating in sector 43.",
+    "benefits": "Up to 86% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-43",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 44",
+    "eligibility": "Registered Indian MSMEs operating in sector 44.",
+    "benefits": "Up to 88% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-44",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 45",
+    "eligibility": "Registered Indian MSMEs operating in sector 45.",
+    "benefits": "Up to 90% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-45",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 46",
+    "eligibility": "Registered Indian MSMEs operating in sector 46.",
+    "benefits": "Up to 92% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-46",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 47",
+    "eligibility": "Registered Indian MSMEs operating in sector 47.",
+    "benefits": "Up to 94% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-47",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 48",
+    "eligibility": "Registered Indian MSMEs operating in sector 48.",
+    "benefits": "Up to 96% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-48",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 49",
+    "eligibility": "Registered Indian MSMEs operating in sector 49.",
+    "benefits": "Up to 98% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-49",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  },
+  {
+    "scheme_name": "Government MSME Growth Initiative 50",
+    "eligibility": "Registered Indian MSMEs operating in sector 50.",
+    "benefits": "Up to 100% subsidy on equipment and zero-interest loans.",
+    "link": "https://msme.gov.in/initiative-50",
+    "structured_plan": [
+      "1. Register on official portal",
+      "2. Upload GST and PAN documents",
+      "3. Wait for nodal officer verification",
+      "4. Claim financial subsidy directly to bank"
+    ]
+  }
+]

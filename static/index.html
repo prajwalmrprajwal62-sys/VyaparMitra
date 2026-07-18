@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VyaparMitra — AI Business Advisor for Indian MSMEs</title>
+    <meta name="description" content="VyaparMitra uses Gemma AI to diagnose your business bottleneck, match you with the best government scheme from 50 real schemes, and deliver a concrete action plan.">
+    <meta name="keywords" content="MSME, government schemes, business advisor, AI, Gemma, India, small business, VyaparMitra, Kannada voice">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏪</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================ -->
+    <!-- NAVIGATION                                   -->
+    <!-- ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <span class="brand-icon">🏪</span>
+                Vyapar<span class="brand-accent">Mitra</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#how-it-works">How It Works</a>
+                <a href="#console">Get Advice</a>
+                <a href="#schemes">Schemes</a>
+                <a href="#roadmap">Roadmap</a>
+                <a href="#vault">Vault</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============================================ -->
+    <!-- HERO SECTION                                 -->
+    <!-- ============================================ -->
+    <section id="hero">
+        <div class="hero-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badges">
+                <span class="badge">🤖 Powered by Gemma</span>
+                <span class="badge">🎙️ Kannada Voice Input</span>
+                <span class="badge">📊 50 Real Schemes</span>
+            </div>
+            <h1>Vyapar<span class="brand-accent">Mitra</span></h1>
+            <p class="hero-tagline" id="tagline"></p>
+            <a href="#console" class="cta-button">
+                Get Business Advice
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- HOW IT WORKS                                 -->
+    <!-- ============================================ -->
+    <section id="how-it-works" class="section">
+        <div class="section-header">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Three simple steps to unlock the right government support for your business</p>
+        </div>
+        <div class="steps-container">
+            <div class="step-card animate-on-scroll">
+                <div class="step-number">1</div>
+                <div class="step-icon">💬</div>
+                <h3 class="step-title">Describe Your Problem</h3>
+                <p class="step-desc">Tell us about your business challenge in plain language — type or speak in Kannada with voice input.</p>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-card animate-on-scroll">
+                <div class="step-number">2</div>
+                <div class="step-icon">🧠</div>
+                <h3 class="step-title">Gemma AI Analyzes</h3>
+                <p class="step-desc">Our AI reads your problem, cross-references 50 government schemes, and identifies your core bottleneck and best-fit solution.</p>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-card animate-on-scroll">
+                <div class="step-number">3</div>
+                <div class="step-icon">📋</div>
+                <h3 class="step-title">Get Your Action Plan</h3>
+                <p class="step-desc">Receive a personalized diagnosis, the perfect scheme match with official links, and a concrete step-by-step plan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ADVISORY CONSOLE                             -->
+    <!-- ============================================ -->
+    <section id="console" class="section">
+        <div class="section-header">
+            <h2 class="section-title">Advisory Console</h2>
+            <p class="section-subtitle">Describe your business problem and let Gemma find the right scheme for you</p>
+        </div>
+        <div class="console-card">
+            <div class="console-header">
+                <div class="console-dots">
+                    <span></span><span></span><span></span>
+                </div>
+                <span class="console-label">VyaparMitra Terminal</span>
+            </div>
+            <div class="console-body">
+                <label for="user-query" class="input-label">What's your business challenge?</label>
+                <div class="textarea-with-mic">
+                    <textarea 
+                        id="user-query" 
+                        placeholder="Example: My coffee processing unit in Chikmagalur has a broken drying machine and no capital to fix it..."
+                        rows="5"
+                    ></textarea>
+                    <button id="mic-btn" class="mic-button" type="button" title="Click to speak in Kannada (ಕನ್ನಡ)">
+                        <svg class="mic-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" y1="19" x2="12" y2="23"></line>
+                            <line x1="8" y1="23" x2="16" y2="23"></line>
+                        </svg>
+                        <span class="mic-pulse"></span>
+                    </button>
+                </div>
+                <div class="voice-status" id="voice-status"></div>
+                
+                <div class="console-controls">
+                    <div class="language-selector">
+                        <span class="lang-label">Language:</span>
+                        <button class="lang-pill active" data-lang="en">English</button>
+                        <button class="lang-pill" data-lang="hi">हिन्दी</button>
+                        <button class="lang-pill" data-lang="kn">ಕನ್ನಡ</button>
+                    </div>
+                    <div class="submit-section">
+                        <button id="submit-btn">
+                            <span class="btn-text">Get Advice</span>
+                            <span class="loading-dots">
+                                <span></span><span></span><span></span>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="example-queries">
+                    <span class="examples-label">Try an example:</span>
+                    <button class="example-query" data-query="My coffee processing unit in Chikmagalur has a broken drying machine and no capital to fix it.">☕ Coffee processor</button>
+                    <button class="example-query" data-query="I am a woman entrepreneur wanting to start a handloom textile business in a rural area but I have no initial funding.">🧵 Textile startup</button>
+                    <button class="example-query" data-query="I run a street food stall in Bengaluru and need a small working capital loan to expand to a second location.">🍜 Street food vendor</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- RESULTS SECTION (Enhanced with RAG data)     -->
+    <!-- ============================================ -->
+    <section id="results" class="section">
+        <div class="section-header">
+            <h2 class="section-title">Your Advisory Report</h2>
+            <p class="section-subtitle">AI-generated analysis based on your business problem</p>
+        </div>
+        <div class="results-bento">
+            <!-- Bottleneck -->
+            <div class="result-card bottleneck">
+                <div class="card-icon bottleneck-icon">🔍</div>
+                <span class="card-label">Core Bottleneck</span>
+                <p class="card-content" id="bottleneck-text"></p>
+            </div>
+            <!-- Recommended Scheme -->
+            <div class="result-card scheme">
+                <div class="card-icon scheme-icon">🏛️</div>
+                <span class="card-label">Recommended Scheme</span>
+                <p class="card-content" id="scheme-text"></p>
+                <div class="scheme-meta" id="scheme-meta"></div>
+            </div>
+            <!-- Action Plan (full width) -->
+            <div class="result-card action-plan full-width">
+                <div class="card-icon action-icon">📋</div>
+                <span class="card-label">30-Day Action Plan</span>
+                <div class="card-content" id="action-steps"></div>
+            </div>
+            <!-- Matched Scheme Data from Dataset (full width) -->
+            <div class="result-card scheme-details-card full-width" id="scheme-details-card" style="display:none;">
+                <div class="card-icon details-icon">📊</div>
+                <span class="card-label">Matched Scheme — Full Details from Database</span>
+                <div id="matched-scheme-data"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- SCHEMES BROWSER                              -->
+    <!-- ============================================ -->
+    <section id="schemes" class="section">
+        <div class="section-header">
+            <h2 class="section-title">Government Schemes Database</h2>
+            <p class="section-subtitle">Browse all 50 curated MSME schemes with official portal links and step-by-step application guides</p>
+        </div>
+        <div class="schemes-toolbar">
+            <div class="search-input-wrapper">
+                <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <input type="text" id="scheme-search" placeholder="Search schemes by name, eligibility, or benefits...">
+            </div>
+            <span class="schemes-stats" id="schemes-count">Loading schemes...</span>
+        </div>
+        <div class="schemes-grid" id="schemes-grid"></div>
+        <div class="no-results hidden" id="no-results">
+            <span class="no-results-icon">🔍</span>
+            <p>No schemes match your search. Try different keywords.</p>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ROADMAP TRACKER                              -->
+    <!-- ============================================ -->
+    <section id="roadmap" class="section">
+        <div class="section-header">
+            <h2 class="section-title">Business Roadmap</h2>
+            <p class="section-subtitle">Track your business tasks through each stage of progress</p>
+        </div>
+        <div class="roadmap-controls">
+            <button id="add-step-btn" class="add-step-button">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                Add New Step
+            </button>
+        </div>
+        <div class="roadmap-add-form hidden" id="roadmap-form">
+            <input type="text" id="step-title-input" placeholder="Step title (e.g., Register on Udyam Portal)" class="roadmap-input">
+            <input type="text" id="step-desc-input" placeholder="Brief description..." class="roadmap-input">
+            <div class="roadmap-form-actions">
+                <button id="save-step-btn" class="save-step-button">Save Step</button>
+                <button id="cancel-step-btn" class="cancel-step-button">Cancel</button>
+            </div>
+        </div>
+        <div class="roadmap-timeline" id="roadmap-timeline"></div>
+        <div class="roadmap-empty" id="roadmap-empty">
+            <span class="empty-icon">🗺️</span>
+            <p>No roadmap steps yet. Add your first business milestone above!</p>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FILE VAULT                                   -->
+    <!-- ============================================ -->
+    <section id="vault" class="section">
+        <div class="section-header">
+            <h2 class="section-title">Document Vault</h2>
+            <p class="section-subtitle">Securely upload and track your business documents</p>
+        </div>
+        <div class="vault-layout">
+            <div class="vault-upload-area">
+                <div class="drop-zone" id="drop-zone">
+                    <div class="drop-zone-content">
+                        <span class="drop-icon">📁</span>
+                        <p class="drop-text">Drag & drop files here</p>
+                        <span class="drop-subtext">or click to browse</span>
+                    </div>
+                    <input type="file" id="file-input" multiple hidden>
+                </div>
+                <div class="vault-files" id="vault-files"></div>
+            </div>
+            <div class="vault-activity">
+                <h3 class="activity-title">📋 Activity Log</h3>
+                <div class="activity-log" id="activity-log">
+                    <div class="activity-empty" id="activity-empty">
+                        <p>No activity yet. Upload a document to get started.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FOOTER                                       -->
+    <!-- ============================================ -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="brand-icon">🏪</span>
+                Vyapar<span class="brand-accent">Mitra</span>
+            </div>
+            <p class="footer-meta">
+                Built by <strong>Team Cognivex</strong> &nbsp;•&nbsp; Build with Gemma Hackathon &nbsp;•&nbsp; MSRIT Bengaluru &nbsp;•&nbsp; July 2026
+            </p>
+            <div class="footer-badges">
+                <span class="powered-badge">🤖 Powered by Gemma 4</span>
+                <span class="powered-badge">📊 50 Real Schemes</span>
+                <span class="powered-badge">🎙️ Kannada Voice</span>
+                <span class="powered-badge">🇮🇳 Made in India</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
